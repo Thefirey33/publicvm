@@ -1,0 +1,5 @@
+# Basic Ignores.
+
+iso
+storage
+oem/cert/

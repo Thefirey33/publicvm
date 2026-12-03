@@ -1,0 +1,3 @@
+fastapi[standard]
+simple-rdp
+static-ffmpeg
